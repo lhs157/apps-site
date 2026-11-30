@@ -19,16 +19,16 @@ Chúng tôi sẽ phản hồi trong vòng 1–2 ngày làm việc.
 ## Câu hỏi thường gặp
 
 **Ứng dụng có cần kết nối Internet không?**
-Không. PourPop chạy hoàn toàn offline; bạn có thể chơi mọi lúc, mọi nơi mà không cần mạng.
+Không. Bạn chơi các màn mà không cần mạng. Mạng chỉ cần cho đăng nhập, lưu đám mây, bảng xếp hạng, tin và quảng cáo.
 
 **Có cần đăng nhập / tài khoản không?**
-Không. Không cần đăng ký, không đăng nhập, không thu thập thông tin cá nhân nào.
+Không bắt buộc. Đăng nhập bằng Apple hoặc Google nếu muốn lưu tiến trình lên đám mây; xoá tài khoản trong Cài đặt ▸ Tài khoản và lưu đám mây.
 
 **Dữ liệu chơi của tôi có bị mất khi xoá app không?**
-Có. Tiến trình, sao và coins được lưu trên thiết bị; xoá app sẽ mất các dữ liệu này.
+Nếu chưa đăng nhập thì có: dữ liệu nằm trên thiết bị. Nếu đã đăng nhập và đồng bộ, đăng nhập lại để khôi phục.
 
 **Coins dùng để làm gì? Có mua bằng tiền thật không?**
-Coins kiếm được khi thắng màn, dùng để mở trợ giúp trong game (Gợi ý, Hút, thêm ống). Coins
+Coins kiếm được khi thắng màn, dùng để mở trợ giúp trong game (Hút, thêm ống). Gợi ý miễn phí hoặc xem quảng cáo. Coins
 không mua được bằng tiền thật. Game miễn phí, có quảng cáo; có thể mua **Gỡ quảng cáo** (một lần) để bỏ
 quảng cáo giữa các màn — khôi phục ở **Cài đặt ▸ Khôi phục giao dịch**.
 
@@ -44,8 +44,8 @@ Chơi lại và thêm ống nếu bị kẹt — không bao giờ thua.
 **PourPop** is a cute water / color-sort puzzle game. Tap a tube, then another, to pour the
 top colour — sort every tube into a single colour to win.
 
-- **Offline:** Plays offline; an internet connection is only used to load ads.
-- **No account:** No sign-up, no login; we never ask for personal information.
+- **Offline:** Puzzles play offline; the internet is used for optional sign-in and cloud save, leaderboard, news, notifications and ads.
+- **Account optional:** Sign in with Apple or Google to keep your progress; delete the account in Settings ▸ Account & Cloud Save.
 - **Free with ads:** Free to play with ads (non-personalized). A one-time **Remove Ads** purchase removes the ads between levels; restore it in Settings ▸ Restore Purchases.
 - **Relaxing:** No timer, no fail — Undo, Restart, and extra tubes whenever you're stuck.
 
