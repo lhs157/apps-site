@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "release-1.0.1",
+      "kind": "release",
+      "version": "1.0.1",
+      "date": "2026-12-01",
+      "title": {
+        "vi": "Bản 1.0.1 có gì mới",
+        "en": "What's new in 1.0.1"
+      },
+      "summary": {
+        "vi": "Cảm ơn bạn đã cùng Thỏ vượt qua bầy Cáo!",
+        "en": "Thanks for helping Bunny outsmart the foxes!"
+      },
+      "highlights": [
+        {
+          "vi": "Lời nhắc chơi vào tối thứ Sáu, bật hoặc tắt ngay trong Cài đặt.",
+          "en": "A Friday-evening play reminder, which you can switch on or off in Settings."
+        },
+        {
+          "vi": "Mục Có gì mới để xem tin mới nhất của game.",
+          "en": "A What's new section with the latest game news."
+        },
+        {
+          "vi": "Chữ trong game được viết lại cho dễ đọc hơn.",
+          "en": "Clearer, friendlier in-game text."
+        }
+      ],
+      "outro": {
+        "vi": "Chúc bạn chơi vui!",
+        "en": "Have fun!"
+      }
+    }
+  ]
+}
