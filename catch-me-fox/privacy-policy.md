@@ -1,4 +1,4 @@
-# Privacy Policy — Catch Me, Fox!
+# Privacy Policy — Bunny vs Fox
 
 **Last updated: 2026-10-05 · Contact: luuhongson157@gmail.com**
 
@@ -6,7 +6,7 @@
 
 ## English
 
-Catch Me, Fox! ("the app") is a puzzle game for iPhone and Android phones. This policy explains what data the app collects and how it is used.
+Bunny vs Fox ("the app") is a puzzle game for iPhone and Android phones. This policy explains what data the app collects and how it is used.
 
 ### 1. No accounts
 The app does not require sign-up or login. We do not collect your name, email, phone number, address or any personally identifying information that you enter.
@@ -45,7 +45,7 @@ Email: luuhongson157@gmail.com
 
 ## Tiếng Việt
 
-Catch Me, Fox! ("ứng dụng") là game giải đố trên iPhone và điện thoại Android. Chính sách này nói rõ ứng dụng thu thập và sử dụng dữ liệu nào.
+Bunny vs Fox ("ứng dụng") là game giải đố trên iPhone và điện thoại Android. Chính sách này nói rõ ứng dụng thu thập và sử dụng dữ liệu nào.
 
 ### 1. Không có tài khoản
 Ứng dụng không yêu cầu đăng ký hay đăng nhập. Chúng tôi không thu thập tên, email, số điện thoại, địa chỉ hay bất kỳ thông tin nhận dạng cá nhân nào do bạn nhập.
