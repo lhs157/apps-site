@@ -1,6 +1,6 @@
 # Bunny vs Fox — Hỗ trợ / Support
 
-**Đố Cáo Bắt Thỏ** là game giải đố theo lượt: bạn là chú thỏ phải hái quả dâu rồi chạy về hang, trong khi bầy cáo đuổi theo từng bước. Thỏ không có vũ khí — hãy dụ cáo đâm vào nhau, húc cây đổ đè cáo, hoặc để gấu vồ chúng.
+**Bunny vs Fox** là game giải đố theo lượt: bạn là chú thỏ phải hái quả dâu rồi chạy về hang, trong khi bầy cáo đuổi theo từng bước. Thỏ không có vũ khí — hãy dụ cáo đâm vào nhau, húc cây đổ đè cáo, hoặc để gấu vồ chúng.
 
 **Bunny vs Fox** is a turn-based puzzle game: you are a rabbit who must pick the strawberry and get back to the burrow while foxes chase you one step at a time. Trick the foxes into crashing into each other, topple trees onto them, or let the bear pounce.
 
