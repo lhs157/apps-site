@@ -1,6 +1,6 @@
 # Privacy Policy — KoKo
 
-**Last updated: 2026-09-24 · Contact: luuhongson157@gmail.com**
+**Last updated: 2026-12-02 · Contact: luuhongson157@gmail.com**
 
 ---
 
@@ -8,8 +8,8 @@
 
 KoKo ("the app"), formerly Kop Kop, is an open-world touch playground for
 children aged 2–6: the Hill (Sky, Meadow, Drawing, Treehouse and a house of everyday activities),
-the School and the World (African savanna, Vietnamese countryside) — full of things to tap, drag and discover. We built it for young children, so we designed it to collect
-**nothing about them**: **there is no sign-up, no login, no chat, no user-generated content, and
+the School and the World (African savanna, Vietnamese countryside) — full of things to tap, drag and discover. We built it for young children to play without a profile.
+**There is no sign-up, no login, no chat, no user-generated content, and
 we never ask for a name, email, photo, or any personal information.**
 
 **What stays on your device.** Room states (which flowers have bloomed, day or night…), the
@@ -23,8 +23,7 @@ advertising or tracking SDKs, and does not use the Advertising Identifier (IDFA 
 Google Play advertising ID on Android). It never shows a tracking-permission prompt because it has
 nothing to track. Like every iOS or Android app, we can see **aggregated, anonymous** statistics
 (downloads, sessions) that Apple or Google Play compiles according to each device's own analytics
-setting — this comes from Apple/Google, contains nothing that identifies you or your child, and we
-receive nothing else.
+setting. These statistics do not identify you or your child.
 
 **Purchases (Apple in-app purchase or Google Play Billing).** Some rooms are unlocked with a
 subscription (monthly or yearly) or a one-time lifetime purchase, paid through **Apple's App
@@ -44,16 +43,17 @@ area.
 **No special permissions.** The app does not request access to your location, camera,
 microphone, photos, contacts, or notifications. Vibration (haptics) is optional and local.
 
-**Internet.** The app plays fully offline. Internet is used only to load store prices and
-check, buy or restore a purchase (Apple's App Store, Google Play, or RevenueCat, as described above), and when
-a parent taps the Privacy / Support / Terms links or sends feedback by email (which open in your
-browser or mail app).
+**Internet.** Starting with version 1.4.0, KoKo uses the internet to download some playrooms and
+updated interface text. The app can reuse content it has already downloaded. Room download requests
+include the app version and identify the requested content. Our hosting provider Cloudflare processes the
+connection information needed to deliver it, such as the IP address. KoKo does not send saved play
+data, parent settings or purchase details with these requests. Internet access is also used for
+purchases and for links or feedback opened by a parent.
 
-**Children's privacy (COPPA / GDPR-K).** The app is made for children and is designed **not to
-collect personal information from anyone**, including children. There is no account, no
-profile, no behavioural advertising, and we never sell or share data for advertising. The only
-third party that receives data is our purchase-validation provider RevenueCat, limited to the
-anonymous purchase information described above.
+**Children's privacy (COPPA / GDPR-K).** KoKo does not ask children for personal information.
+There is no account, profile or behavioural advertising. We do not sell or share data for
+advertising. Our service providers handle the information needed to deliver content and validate
+purchases as described above.
 
 **Changes.** We may update this policy; the "Last updated" date will change accordingly.
 
@@ -66,8 +66,8 @@ anonymous purchase information described above.
 KoKo ("ứng dụng", tên cũ Kop Kop) là sân chơi chạm mở cho trẻ 2–6 tuổi:
 Ngọn Đồi (Bầu Trời, Đồng Cỏ, Bàn Vẽ, Nhà Trên Cây và ngôi nhà những việc thường ngày), Trường Học
 và Thế Giới (Trảng Cỏ Châu Phi, làng quê Việt Nam) — đầy thứ để chạm, kéo và khám phá.
-Ứng dụng làm cho trẻ nhỏ nên được thiết kế để **không thu thập gì về trẻ**: **không đăng ký,
-không đăng nhập, không trò chuyện, không nội dung do người dùng tạo, và không bao giờ hỏi tên,
+Ứng dụng giúp trẻ chơi mà không cần hồ sơ cá nhân. **Không đăng ký, không đăng nhập,
+không trò chuyện, không nội dung do người dùng tạo, và không bao giờ hỏi tên,
 email, ảnh hay bất kỳ thông tin cá nhân nào.**
 
 **Dữ liệu ở lại trên máy bạn.** Trạng thái các phòng (hoa đã nở, ngày hay đêm…), cài đặt của phụ
@@ -81,8 +81,7 @@ SDK quảng cáo/theo dõi của bên thứ ba, không dùng mã định danh qu
 quảng cáo Google Play trên Android). Ứng dụng không bao giờ hiện hộp thoại xin quyền theo dõi vì
 không có gì để theo dõi. Như mọi ứng dụng iOS hay Android, chúng tôi có thể xem số liệu **tổng
 hợp, ẩn danh** (lượt tải, phiên dùng) do Apple hoặc Google Play thống kê theo cài đặt số liệu
-phân tích riêng của từng máy — số liệu này đến từ Apple/Google, không chứa gì nhận dạng bạn hay
-con bạn, và ngoài nó chúng tôi không nhận thêm gì.
+phân tích riêng của từng máy. Những số liệu này không nhận dạng bạn hay con bạn.
 
 **Mua hàng (mua trong ứng dụng của Apple hoặc Google Play Billing).** Một số phòng mở khoá bằng
 gói đăng ký (tháng hoặc năm) hoặc mua trọn đời một lần, thanh toán qua **App Store của Apple
@@ -101,15 +100,17 @@ Màn mua hàng và cài đặt nằm **sau cổng phụ huynh hai ngón**, trẻ
 **Không xin quyền đặc biệt.** Ứng dụng không xin quyền vị trí, camera, micro, ảnh, danh bạ hay
 thông báo. Rung (haptics) là tuỳ chọn và chỉ chạy tại máy.
 
-**Internet.** Ứng dụng chơi hoàn toàn ngoại tuyến. Internet chỉ dùng để tải giá, kiểm tra, mua
-hoặc khôi phục gói (App Store của Apple, Google Play, hoặc RevenueCat như trên), và khi phụ huynh bấm liên kết
-Quyền riêng tư / Hỗ trợ / Điều khoản hoặc gửi góp ý qua email (mở trong trình duyệt hoặc ứng dụng
-thư).
+**Internet.** Từ phiên bản 1.4.0, KoKo dùng Internet để tải một số phòng chơi và chữ giao diện
+đã cập nhật. Ứng dụng có thể dùng lại nội dung đã tải. Yêu cầu tải phòng chơi ghi phiên bản
+ứng dụng và nội dung cần tải. Cloudflare, nhà cung cấp dịch vụ lưu trữ, xử lý thông tin kết nối cần thiết để gửi
+nội dung, chẳng hạn địa chỉ IP. KoKo không gửi dữ liệu chơi đã lưu, cài đặt phụ huynh hay thông tin
+mua hàng kèm các yêu cầu này. Internet cũng được dùng khi mua hàng hoặc khi phụ huynh mở liên kết
+hay gửi góp ý.
 
-**Quyền riêng tư của trẻ em (COPPA / GDPR-K).** Ứng dụng dành cho trẻ em và được thiết kế để
-**không thu thập thông tin cá nhân của bất kỳ ai**, kể cả trẻ. Không tài khoản, không hồ sơ, không
-quảng cáo theo hành vi, không bao giờ bán hay chia sẻ dữ liệu cho quảng cáo. Bên thứ ba duy nhất
-nhận dữ liệu là dịch vụ xác thực mua hàng RevenueCat, chỉ gồm thông tin mua hàng ẩn danh nêu trên.
+**Quyền riêng tư của trẻ em (COPPA / GDPR-K).** KoKo không yêu cầu trẻ cung cấp thông tin cá nhân.
+Ứng dụng không có tài khoản, hồ sơ hay quảng cáo theo hành vi. Chúng tôi không bán hoặc chia sẻ dữ
+liệu cho quảng cáo. Các nhà cung cấp dịch vụ xử lý thông tin cần thiết để chuyển nội dung và xác
+thực giao dịch như mô tả ở trên.
 
 **Thay đổi.** Chính sách có thể được cập nhật; ngày "Last updated" sẽ đổi theo.
 
