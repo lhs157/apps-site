@@ -43,7 +43,8 @@ ourselves.
 
 If you are in the European Economic Area, the UK or Switzerland, you are asked for consent
 through Google's consent form (UMP) and you can change your choice any time in
-**Settings ▸ Privacy choices**.
+**Settings ▸ Privacy choices**. In supported US states on iPhone and iPad, the same
+menu opens Google's opt-out form for applicable advertising data sharing.
 
 **In-app purchase — Remove Ads.** The app offers a one-time purchase, "Remove Ads"
 ($2.99; price may vary by region), which removes banner and interstitial ads. The payment
@@ -135,7 +136,8 @@ https://policies.google.com/privacy. Chúng tôi không nhận và không tự d
 
 Nếu bạn ở Khu vực Kinh tế Châu Âu (EEA), Anh hoặc Thuỵ Sĩ, bạn sẽ được hỏi đồng ý qua
 biểu mẫu của Google (UMP) và có thể đổi lựa chọn bất cứ lúc nào trong **Settings ▸ Privacy
-choices**.
+choices**. Tại các tiểu bang Hoa Kỳ được hỗ trợ trên iPhone và iPad, mục này cũng mở
+biểu mẫu của Google để từ chối chia sẻ dữ liệu dùng cho quảng cáo theo quy định tại đó.
 
 **Mua trong ứng dụng — Remove Ads.** Ứng dụng có một gói mua một lần "Remove Ads" ($2.99;
 giá có thể khác theo khu vực) để tắt banner và quảng cáo xen giữa. Thanh toán do cửa hàng
