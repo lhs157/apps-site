@@ -1,6 +1,6 @@
 # Privacy Policy — Gridlock: Car Jam Puzzle
 
-**Last updated: 2026-11-20 · Contact: luuhongson157@gmail.com**
+**Last updated: 2026-12-07 · Contact: luuhongson157@gmail.com**
 
 ---
 
@@ -24,12 +24,17 @@ them and no way to read them.
 **Advertising (Google AdMob).** The app shows ads served by **Google AdMob** (Google LLC):
 a banner on the world/level selection screens, interstitial ads between some levels, and
 optional rewarded ads that you choose to watch in exchange for extra hints, magic, or to
-view a solution. Ads are **non-personalized**: the app requests non-personalized ads only,
-does **not** use App Tracking Transparency or the Advertising Identifier (IDFA) for
-tracking, and does not track you across other apps or websites.
+view a solution. Versions without an Apple tracking prompt request non-personalized ads.
+On iPhone and iPad versions with that prompt, Gridlock requests personalized ads only if
+you allow tracking through Apple's App Tracking Transparency and your regional privacy
+choices permit it. When permitted, Google may use the advertising identifier (IDFA) and
+ad activity to personalize or measure ads across apps and websites. If you decline,
+Gridlock requests non-personalized ads when allowed by your regional choices. Your
+tracking choice does not affect gameplay. You can change it in the device's Tracking
+settings.
 
 To serve and measure ads and to prevent fraud, the AdMob SDK may collect and process on
-its own behalf: non-tracking, resettable or temporary device identifiers, your IP address,
+its own behalf: device identifiers subject to your choices, your IP address,
 device information (model, operating system, language), ad interaction data, and SDK
 diagnostics/crash information. This data is handled by Google under Google's policies:
 https://policies.google.com/technologies/partner-sites and
@@ -111,13 +116,18 @@ không có cách nào đọc được chúng.
 
 **Quảng cáo (Google AdMob).** Ứng dụng hiển thị quảng cáo do **Google AdMob** (Google LLC)
 cung cấp: banner ở màn chọn world/level, quảng cáo xen giữa sau một số màn, và quảng cáo
-thưởng tự chọn mà bạn xem để nhận thêm gợi ý, magic hoặc xem lời giải. Quảng cáo là
-**không cá nhân hoá**: ứng dụng chỉ yêu cầu quảng cáo không cá nhân hoá, **không** dùng App
-Tracking Transparency hay Mã định danh quảng cáo (IDFA) để theo dõi, và không theo dõi bạn
-qua các ứng dụng hay trang web khác.
+thưởng tự chọn mà bạn xem để nhận thêm gợi ý, magic hoặc xem lời giải. Các phiên bản
+không có hộp thoại theo dõi của Apple chỉ yêu cầu quảng cáo không cá nhân hóa.
+Trên phiên bản iPhone và iPad có hộp thoại này, Gridlock chỉ yêu cầu quảng cáo cá nhân hóa
+khi bạn cho phép theo dõi qua App Tracking Transparency của Apple và lựa chọn quyền
+riêng tư theo vùng của bạn cho phép. Khi được phép, Google có thể dùng mã định danh
+quảng cáo (IDFA) và hoạt động quảng cáo để cá nhân hóa hoặc đo lường quảng cáo trên
+các ứng dụng và trang web. Nếu bạn từ chối, Gridlock yêu cầu quảng cáo không cá nhân hóa
+khi lựa chọn theo vùng cho phép. Lựa chọn theo dõi không ảnh hưởng đến việc chơi game.
+Bạn có thể thay đổi lựa chọn trong mục Theo dõi của Cài đặt thiết bị.
 
 Để phân phát và đo lường quảng cáo, chống gian lận, SDK AdMob có thể thu thập và xử lý
-theo tư cách riêng của Google: định danh thiết bị dạng quảng cáo không theo dõi/ID tạm thời,
+theo tư cách riêng của Google: định danh thiết bị theo lựa chọn của bạn,
 địa chỉ IP, thông tin thiết bị (model, hệ điều hành, ngôn ngữ), dữ liệu tương tác quảng
 cáo và số liệu chẩn đoán/sự cố của SDK. Dữ liệu này do Google xử lý theo chính sách của
 Google: https://policies.google.com/technologies/partner-sites và
