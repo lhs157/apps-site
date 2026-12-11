@@ -1,6 +1,6 @@
 # Privacy Policy — Knight Shift
 
-**Last updated: 2026-11-19 · Contact: luuhongson157@gmail.com**
+**Last updated: 2026-12-11 · Contact: luuhongson157@gmail.com**
 
 ---
 
@@ -38,10 +38,10 @@ For these legacy platform saves, we do not receive a separate copy.
 The app uses **Game Center** (iOS) and **Google Play Games Services** (Android) for leaderboards and achievements. Your game nickname and scores are handled and shown to other players by Apple or Google, according to your own settings with them. Apple's privacy policy: https://www.apple.com/legal/privacy/. Google's: https://policies.google.com/privacy.
 
 ### 5. Ads (Google AdMob)
-The app is free and shows ads from Google AdMob:
+The app is free. On iPhone, iPad and Android versions before 2.4.2, Google AdMob may show these ads:
 
 - **Rewarded ads**, only when you tap to watch one: to double your Gold, to call a Resupply, or to get a second spin.
-- **Interstitial (full-screen) ads**, at natural breaks after a win, never before night 11. The default interval is 10 wins and 10 minutes; these intervals may be adjusted through remote configuration. The **Knight for Life** purchase turns interstitial ads off.
+- **Interstitial (full-screen) ads** on iPhone, iPad and earlier Android versions, at natural breaks after a win, never before night 11. The default interval is 10 wins and 10 minutes; these intervals may be adjusted through remote configuration. The **Knight for Life** purchase turns interstitial ads off.
 
 **Personalised ads.** Ads can be personalised. On iOS this happens only if you allow it in Apple's App Tracking Transparency prompt, which the app shows after night 3. If you do not allow it, the app does not use the advertising identifier (IDFA).
 
@@ -65,6 +65,8 @@ The app uses **Firebase Analytics** from Google to understand how the game is pl
 The app also uses **Firebase Remote Config** to download settings (for example turning an event on or off, or the pace of ads). Firebase processes installation identifiers and technical request information to provide this service.
 
 Firebase privacy information: https://firebase.google.com/support/privacy. Google's policy: https://policies.google.com/privacy.
+
+**TinySauce on Android.** Starting with Android 2.4.2, Knight Shift uses TinySauce to send gameplay and performance analytics to Voodoo. This includes level entries, results, scores and duration, session activity, a randomly generated analytics identifier, app and operating system versions, and performance measurements. The SDK also makes a network request to determine whether to show a consent form. Where TinySauce asks for analytics consent, it sends analytics only if you allow it. See [Voodoo’s privacy policy](https://voodoo.io/privacy).
 
 ### 7a. Game configuration and news
 The app downloads public game settings, descriptions, release news and update information from our Cloudflare-hosted service. These requests do not include your game save, purchase receipts or player ID. Cloudflare processes network information such as IP addresses, requested URLs and HTTP headers to deliver and protect the service. The configuration database stores game content, not player profiles. Some shared promotional content is hosted on GitHub Pages. Provider policies: https://www.cloudflare.com/privacypolicy/ and https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
@@ -130,10 +132,10 @@ Tính năng lưu mây cũ dùng dịch vụ của từng nền tảng. Trong b�
 Ứng dụng dùng **Game Center** (iOS) và **Google Play Games Services** (Android) cho bảng xếp hạng và thành tựu. Biệt danh và điểm của bạn do Apple hoặc Google xử lý và hiển thị cho người chơi khác theo cài đặt của chính bạn với họ. Chính sách của Apple: https://www.apple.com/legal/privacy/. Của Google: https://policies.google.com/privacy.
 
 ### 5. Quảng cáo (Google AdMob)
-Ứng dụng miễn phí và hiện quảng cáo từ Google AdMob:
+Ứng dụng miễn phí. Trên iPhone, iPad và các bản Android trước 2.4.2, Google AdMob có thể hiện các quảng cáo sau:
 
 - **Quảng cáo có thưởng**, chỉ khi bạn tự bấm xem: để nhân đôi Vàng, gọi Tiếp viện, hoặc có lượt quay thứ hai.
-- **Quảng cáo toàn màn hình (interstitial)**, ở điểm nghỉ sau khi thắng, không trước đêm 11. Khoảng cách mặc định là 10 trận thắng và 10 phút; các khoảng cách này có thể được điều chỉnh qua cấu hình từ xa. Gói **Hiệp Sĩ Trọn Đời** tắt quảng cáo toàn màn hình.
+- **Quảng cáo toàn màn hình (interstitial)** trên iPhone, iPad và các bản Android trước đây, ở điểm nghỉ sau khi thắng, không trước đêm 11. Khoảng cách mặc định là 10 trận thắng và 10 phút; các khoảng cách này có thể được điều chỉnh qua cấu hình từ xa. Gói **Hiệp Sĩ Trọn Đời** tắt quảng cáo toàn màn hình.
 
 **Quảng cáo cá nhân hoá.** Quảng cáo có thể được cá nhân hoá. Trên iOS, điều này chỉ xảy ra nếu bạn cho phép ở hộp thoại App Tracking Transparency của Apple; ứng dụng hiện hộp thoại này sau đêm 3. Nếu bạn không cho phép, ứng dụng không dùng mã định danh quảng cáo (IDFA).
 
@@ -157,6 +159,8 @@ Nguồn cho danh sách trên (tra ngày 19/10/2026): https://developers.google.c
 Ứng dụng cũng dùng **Firebase Remote Config** để tải cấu hình (ví dụ bật/tắt một sự kiện, hay nhịp hiện quảng cáo). Firebase xử lý mã định danh bản cài đặt và thông tin kỹ thuật của yêu cầu để cung cấp dịch vụ này.
 
 Thông tin quyền riêng tư của Firebase: https://firebase.google.com/support/privacy. Chính sách của Google: https://policies.google.com/privacy.
+
+**TinySauce trên Android.** Từ bản Android 2.4.2, Knight Shift dùng TinySauce để gửi dữ liệu chơi và hiệu suất cho Voodoo. Dữ liệu gồm lượt vào màn, kết quả, điểm và thời lượng, hoạt động trong phiên, mã phân tích tạo ngẫu nhiên, phiên bản ứng dụng và hệ điều hành, cùng các số đo hiệu suất. SDK cũng gửi một yêu cầu qua mạng để xác định có cần hiện biểu mẫu đồng ý hay không. Ở nơi TinySauce hỏi quyền phân tích, SDK chỉ gửi dữ liệu phân tích nếu bạn đồng ý. Xem [chính sách quyền riêng tư của Voodoo](https://voodoo.io/privacy).
 
 ### 7a. Cấu hình và tin tức trò chơi
 Ứng dụng tải cấu hình công khai, mô tả, tin phiên bản và thông tin cập nhật từ dịch vụ của chúng tôi trên Cloudflare. Các yêu cầu này không chứa bản lưu trò chơi, biên nhận mua hàng hoặc mã người chơi. Cloudflare xử lý thông tin mạng như địa chỉ IP, URL được yêu cầu và HTTP header để chuyển dữ liệu và bảo vệ dịch vụ. Cơ sở dữ liệu cấu hình lưu nội dung trò chơi, không lưu hồ sơ người chơi. Một số nội dung quảng bá dùng chung được lưu trên GitHub Pages. Chính sách nhà cung cấp: https://www.cloudflare.com/privacypolicy/ và https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
