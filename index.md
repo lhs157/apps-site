@@ -4,6 +4,15 @@ Apps built with care for Vietnamese users.
 
 ---
 
+## Warren Peace — Bảo vệ vườn cà rốt
+
+Help a rabbit defend the garden by merging cards, improving gear and growing the garden between battles.
+
+- [Support & Contact](warren-peace/support.md)
+- [Privacy Policy](warren-peace/privacy-policy.md)
+
+---
+
 ## Afloat: Flood Escape Puzzle — Nước Lên, giải đố thoát lũ
 
 A cartoon puzzle game: the water rises floor by floor, and you direct your helpers to fix the stairs,
