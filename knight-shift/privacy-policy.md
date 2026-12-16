@@ -1,6 +1,6 @@
 # Privacy Policy — Knight Shift
 
-**Last updated: 2026-12-11 · Contact: luuhongson157@gmail.com**
+**Last updated: 2026-12-16 · Contact: luuhongson157@gmail.com**
 
 ---
 
@@ -66,7 +66,7 @@ The app also uses **Firebase Remote Config** to download settings (for example t
 
 Firebase privacy information: https://firebase.google.com/support/privacy. Google's policy: https://policies.google.com/privacy.
 
-**TinySauce on Android.** Starting with Android 2.4.2, Knight Shift uses TinySauce to send gameplay and performance analytics to Voodoo. This includes level entries, results, scores and duration, session activity, a randomly generated analytics identifier, app and operating system versions, and performance measurements. The SDK also makes a network request to determine whether to show a consent form. Where TinySauce asks for analytics consent, it sends analytics only if you allow it. See [Voodoo’s privacy policy](https://voodoo.io/privacy).
+**TinySauce on Android.** Starting with Android 2.4.2, Knight Shift uses TinySauce to send gameplay and performance analytics to Voodoo. This includes level entries, results, scores and duration, session activity, a randomly generated analytics identifier, the device's advertising ID where available, app and operating system versions, and performance measurements. The SDK also makes a network request to determine whether to show a consent form. Where TinySauce asks for analytics consent, it sends analytics only if you allow it. See [Voodoo’s privacy policy](https://voodoo.io/privacy).
 
 ### 7a. Game configuration and news
 The app downloads public game settings, descriptions, release news and update information from our Cloudflare-hosted service. These requests do not include your game save, purchase receipts or player ID. Cloudflare processes network information such as IP addresses, requested URLs and HTTP headers to deliver and protect the service. The configuration database stores game content, not player profiles. Some shared promotional content is hosted on GitHub Pages. Provider policies: https://www.cloudflare.com/privacypolicy/ and https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
@@ -160,7 +160,7 @@ Nguồn cho danh sách trên (tra ngày 19/10/2026): https://developers.google.c
 
 Thông tin quyền riêng tư của Firebase: https://firebase.google.com/support/privacy. Chính sách của Google: https://policies.google.com/privacy.
 
-**TinySauce trên Android.** Từ bản Android 2.4.2, Knight Shift dùng TinySauce để gửi dữ liệu chơi và hiệu suất cho Voodoo. Dữ liệu gồm lượt vào màn, kết quả, điểm và thời lượng, hoạt động trong phiên, mã phân tích tạo ngẫu nhiên, phiên bản ứng dụng và hệ điều hành, cùng các số đo hiệu suất. SDK cũng gửi một yêu cầu qua mạng để xác định có cần hiện biểu mẫu đồng ý hay không. Ở nơi TinySauce hỏi quyền phân tích, SDK chỉ gửi dữ liệu phân tích nếu bạn đồng ý. Xem [chính sách quyền riêng tư của Voodoo](https://voodoo.io/privacy).
+**TinySauce trên Android.** Từ bản Android 2.4.2, Knight Shift dùng TinySauce để gửi dữ liệu chơi và hiệu suất cho Voodoo. Dữ liệu gồm lượt vào màn, kết quả, điểm và thời lượng, hoạt động trong phiên, mã phân tích tạo ngẫu nhiên, mã quảng cáo của thiết bị nếu có, phiên bản ứng dụng và hệ điều hành, cùng các số đo hiệu suất. SDK cũng gửi một yêu cầu qua mạng để xác định có cần hiện biểu mẫu đồng ý hay không. Ở nơi TinySauce hỏi quyền phân tích, SDK chỉ gửi dữ liệu phân tích nếu bạn đồng ý. Xem [chính sách quyền riêng tư của Voodoo](https://voodoo.io/privacy).
 
 ### 7a. Cấu hình và tin tức trò chơi
 Ứng dụng tải cấu hình công khai, mô tả, tin phiên bản và thông tin cập nhật từ dịch vụ của chúng tôi trên Cloudflare. Các yêu cầu này không chứa bản lưu trò chơi, biên nhận mua hàng hoặc mã người chơi. Cloudflare xử lý thông tin mạng như địa chỉ IP, URL được yêu cầu và HTTP header để chuyển dữ liệu và bảo vệ dịch vụ. Cơ sở dữ liệu cấu hình lưu nội dung trò chơi, không lưu hồ sơ người chơi. Một số nội dung quảng bá dùng chung được lưu trên GitHub Pages. Chính sách nhà cung cấp: https://www.cloudflare.com/privacypolicy/ và https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.
