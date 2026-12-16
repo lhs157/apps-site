@@ -10,9 +10,15 @@ Luu Hong Son develops Warren Peace for iOS. You can play without creating a game
 
 The game stores progress, garden upgrades, inventory, rewards, settings and a recovery copy on your device. It keeps identifiers for delivered purchases to avoid granting an order twice. Deleting the app removes its local game files. Contact support before deleting the app if you need help with a save.
 
+### Optional account and cloud save
+
+In versions with account support, you can choose Google or Apple in Settings → Account. Firebase Authentication processes your sign-in identifier and profile information provided by the chosen service, which may include an email address. We use the resulting ID token to authenticate requests to our Cloudflare service. The service stores a hashed user identifier, save revision and time, game progress, inventory, reward and purchase delivery history. Your password stays with the sign-in provider. Device settings stay on the device.
+
+Signing in can transfer your guest ranking to the account. Signing out keeps your save for your next sign-in. To remove your cloud save, account and associated rankings, choose Settings → Account → Delete account, confirm and authenticate again. A hashed identifier is retained to block old submissions. Deleting the app alone does not delete the cloud save. Contact support if you cannot sign in. [Firebase privacy information](https://firebase.google.com/support/privacy).
+
 ### Public rankings
 
-Versions with rankings automatically send your cleared stage count and rabbit XP to our Cloudflare service using a random guest key stored on your device. The service stores a hash of the key, an assigned nickname, your best scores and when you reached them. Other players can see your nickname, scores and positions. The rankings do not use your real name, email address or advertising ID.
+Versions with rankings automatically send your cleared stage count and rabbit XP to our Cloudflare service using an account token or a random guest key stored on your device. The service stores a hash of the key, an assigned nickname, your best scores and when you reached them. Other players can see your nickname, scores and positions. The rankings do not use your real name, email address or advertising ID.
 
 We keep the record to maintain lifetime rankings until you request removal or we retire the service. Deleting the app does not remove the public record. Contact support below to request removal. We retain the revoked key hash to prevent delayed submissions from recreating a removed entry. Never send your guest key to support.
 
@@ -52,9 +58,15 @@ Warren Peace là trò chơi trên iOS do Luu Hong Son phát triển. Bạn có t
 
 Trò chơi lưu tiến độ, nâng cấp khu vườn, vật phẩm, phần thưởng, cài đặt và bản sao dự phòng trên thiết bị. Game lưu mã giao dịch đã cấp hàng để tránh cộng trùng phần thưởng. Khi xóa ứng dụng, bạn cũng xóa các tệp game lưu trên máy. Nếu cần hỗ trợ về tiến độ, hãy liên hệ trước khi xóa ứng dụng.
 
+### Tài khoản và lưu trên đám mây
+
+Ở phiên bản hỗ trợ tài khoản, bạn có thể chọn Google hoặc Apple trong Cài đặt → Tài khoản. Firebase Authentication xử lý mã đăng nhập và thông tin hồ sơ do dịch vụ bạn chọn cung cấp, có thể gồm địa chỉ email. Chúng tôi dùng mã xác thực để kiểm tra yêu cầu gửi đến dịch vụ trên Cloudflare. Dịch vụ lưu mã người dùng đã băm, phiên bản và thời điểm lưu, tiến độ chơi, vật phẩm, lịch sử nhận thưởng và giao hàng đã mua. Mật khẩu do nhà cung cấp đăng nhập quản lý. Các tùy chọn trên thiết bị được lưu riêng trên máy.
+
+Khi đăng nhập, thứ hạng khách có thể được chuyển sang tài khoản. Khi đăng xuất, bản lưu vẫn được giữ cho lần đăng nhập sau. Để xóa bản lưu trên đám mây, tài khoản và thứ hạng liên quan, chọn Cài đặt → Tài khoản → Xóa tài khoản, xác nhận rồi xác thực lại. Chúng tôi giữ mã đã băm để chặn dữ liệu cũ gửi lại. Gỡ ứng dụng không xóa bản lưu trên đám mây. Nếu không đăng nhập được, bạn có thể liên hệ bộ phận hỗ trợ. [Thông tin quyền riêng tư của Firebase](https://firebase.google.com/support/privacy).
+
 ### Bảng xếp hạng công khai
 
-Ở phiên bản có bảng xếp hạng, trò chơi tự gửi số màn bạn đã thắng và XP thỏ đến dịch vụ của chúng tôi trên Cloudflare bằng một khóa khách ngẫu nhiên lưu trên thiết bị. Dịch vụ lưu giá trị băm của khóa, biệt danh được cấp, kỷ lục và thời điểm đạt từng kỷ lục. Người chơi khác có thể thấy biệt danh, điểm và thứ hạng của bạn. Bảng xếp hạng không dùng tên thật, địa chỉ email hay mã quảng cáo của bạn.
+Ở phiên bản có bảng xếp hạng, trò chơi tự gửi số màn bạn đã thắng và XP thỏ đến dịch vụ của chúng tôi trên Cloudflare bằng mã xác thực tài khoản hoặc một khóa khách ngẫu nhiên lưu trên thiết bị. Dịch vụ lưu giá trị băm của khóa, biệt danh được cấp, kỷ lục và thời điểm đạt từng kỷ lục. Người chơi khác có thể thấy biệt danh, điểm và thứ hạng của bạn. Bảng xếp hạng không dùng tên thật, địa chỉ email hay mã quảng cáo của bạn.
 
 Chúng tôi giữ bản ghi để xếp hạng tích lũy đến khi bạn yêu cầu xóa hoặc dịch vụ ngừng hoạt động. Xóa trò chơi khỏi máy không xóa bản ghi công khai. Bạn có thể liên hệ bộ phận hỗ trợ bên dưới để yêu cầu xóa. Chúng tôi giữ giá trị băm của khóa đã thu hồi để dữ liệu gửi muộn không tạo lại bản ghi. Bạn không cần gửi khóa khách cho bộ phận hỗ trợ.
 
