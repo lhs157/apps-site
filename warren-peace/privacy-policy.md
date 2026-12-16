@@ -1,6 +1,6 @@
 # Privacy Policy — Warren Peace
 
-**Last updated 2026-12-15 · Contact [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com)**
+**Last updated 2026-12-16 · Contact [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com)**
 
 ## English
 
@@ -9,6 +9,12 @@ Luu Hong Son develops Warren Peace for iOS. You can play without creating a game
 ### Your saved game
 
 The game stores progress, garden upgrades, inventory, rewards, settings and a recovery copy on your device. It keeps identifiers for delivered purchases to avoid granting an order twice. Deleting the app removes its local game files. Contact support before deleting the app if you need help with a save.
+
+### Public rankings
+
+Versions with rankings automatically send your cleared stage count and rabbit XP to our Cloudflare service using a random guest key stored on your device. The service stores a hash of the key, an assigned nickname, your best scores and when you reached them. Other players can see your nickname, scores and positions. The rankings do not use your real name, email address or advertising ID.
+
+We keep the record to maintain lifetime rankings until you request removal or we retire the service. Deleting the app does not remove the public record. Contact support below to request removal. We retain the revoked key hash to prevent delayed submissions from recreating a removed entry. Never send your guest key to support.
 
 ### Downloads and purchases
 
@@ -45,6 +51,12 @@ Warren Peace là trò chơi trên iOS do Luu Hong Son phát triển. Bạn có t
 ### Tiến độ chơi
 
 Trò chơi lưu tiến độ, nâng cấp khu vườn, vật phẩm, phần thưởng, cài đặt và bản sao dự phòng trên thiết bị. Game lưu mã giao dịch đã cấp hàng để tránh cộng trùng phần thưởng. Khi xóa ứng dụng, bạn cũng xóa các tệp game lưu trên máy. Nếu cần hỗ trợ về tiến độ, hãy liên hệ trước khi xóa ứng dụng.
+
+### Bảng xếp hạng công khai
+
+Ở phiên bản có bảng xếp hạng, trò chơi tự gửi số màn bạn đã thắng và XP thỏ đến dịch vụ của chúng tôi trên Cloudflare bằng một khóa khách ngẫu nhiên lưu trên thiết bị. Dịch vụ lưu giá trị băm của khóa, biệt danh được cấp, kỷ lục và thời điểm đạt từng kỷ lục. Người chơi khác có thể thấy biệt danh, điểm và thứ hạng của bạn. Bảng xếp hạng không dùng tên thật, địa chỉ email hay mã quảng cáo của bạn.
+
+Chúng tôi giữ bản ghi để xếp hạng tích lũy đến khi bạn yêu cầu xóa hoặc dịch vụ ngừng hoạt động. Xóa trò chơi khỏi máy không xóa bản ghi công khai. Bạn có thể liên hệ bộ phận hỗ trợ bên dưới để yêu cầu xóa. Chúng tôi giữ giá trị băm của khóa đã thu hồi để dữ liệu gửi muộn không tạo lại bản ghi. Bạn không cần gửi khóa khách cho bộ phận hỗ trợ.
 
 ### Tải nội dung và mua hàng
 
