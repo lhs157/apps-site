@@ -296,7 +296,8 @@
         "sv": "Borgförsvar från skymning till gryning",
         "th": "ป้องกันปราสาทตั้งแต่ค่ำยันรุ่งสาง",
         "tr": "Alacakaranlıktan şafağa kale savunması",
-        "zh-Hant": "從黃昏守到黎明的守城遊戲"
+        "zh-Hant": "從黃昏守到黎明的守城遊戲",
+        "uk": "Оборона замку від сутінків до світанку"
       },
       "icon": "promo/img/knightshift-icon-v1.webp",
       "ios": {
@@ -479,7 +480,8 @@
         "sv": "Överlista rävarna, ett drag i taget",
         "th": "ชิงไหวชิงพริบกับจิ้งจอกทีละก้าว",
         "tr": "Tilkileri hamle hamle alt et",
-        "zh-Hant": "步步為營，智取狐狸"
+        "zh-Hant": "步步為營，智取狐狸",
+        "uk": "Перехитри лисиць — хід за ходом"
       },
       "icon": "promo/img/catchmefox-icon-v1.webp",
       "ios": {
@@ -540,7 +542,8 @@
         "sv": "Skjut bilarna, släpp fram den röda",
         "th": "เลื่อนรถหลบทาง พารถสีแดงออก",
         "tr": "Arabaları kaydır, kırmızıyı kurtar",
-        "zh-Hant": "滑動車輛，讓紅車脫困"
+        "zh-Hant": "滑動車輛，讓紅車脫困",
+        "uk": "Пересувай машини, звільни червону"
       },
       "icon": "promo/img/gridlock-icon-v1.webp",
       "ios": {
@@ -601,7 +604,8 @@
         "sv": "Mysiga vattensorteringspussel",
         "th": "เกมพัซเซิลเรียงสีน้ำสุดผ่อนคลาย",
         "tr": "Rahatlatıcı su sıralama bulmacaları",
-        "zh-Hant": "療癒系倒水分類益智遊戲"
+        "zh-Hant": "療癒系倒水分類益智遊戲",
+        "uk": "Затишні головоломки з переливанням води"
       },
       "icon": "promo/img/pourpop-icon-v1.webp",
       "ios": {

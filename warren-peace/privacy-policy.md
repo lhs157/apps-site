@@ -1,6 +1,6 @@
 # Privacy Policy — Warren Peace
 
-**Last updated 2026-12-16 · Contact [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com)**
+**Last updated 2026-12-17 · Contact [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com)**
 
 ## English
 
@@ -33,6 +33,8 @@ Apple processes payments. Through Unity In-App Purchasing, the game uses product
 We use Google Analytics for Firebase to understand where players struggle and how often they return. Events can include level starts, wins, losses, restarts, returns to the garden, play time, waves cleared, equipment, rabbit level, card actions, ad rewards and items delivered. Our custom gameplay events exclude names, receipts and transaction IDs.
 
 Google's SDK may also process installation identifiers, device and app information, approximate location derived from network information, sessions and purchase events. [Firebase data disclosures](https://firebase.google.com/docs/ios/app-store-data-collection).
+
+In versions with crash reports, Firebase Crashlytics receives a technical report when the game crashes or runs into an error: the kind of error, where in the code it happened, the device model, the iOS and game versions, the time and an installation identifier. We use it only to find and fix faults. The errors recorded by our game code are sent without their message text. [Crashlytics data](https://firebase.google.com/support/privacy).
 
 ### Optional rewarded ads
 
@@ -81,6 +83,8 @@ Apple xử lý thanh toán. Thông qua Unity In-App Purchasing, game dùng mã s
 Chúng tôi dùng Google Analytics cho Firebase để tìm những màn người chơi gặp khó khăn và xem họ quay lại thường xuyên đến mức nào. Game có thể ghi nhận lúc bắt đầu màn, thắng, thua, chơi lại, về vườn, thời gian chơi, số đợt đã vượt qua, trang bị, cấp thỏ, thao tác với thẻ, phần thưởng quảng cáo và vật phẩm đã cấp. Các sự kiện do chúng tôi thiết lập không kèm tên, biên lai hay mã giao dịch.
 
 Bộ công cụ của Google còn có thể xử lý mã nhận dạng bản cài đặt, thông tin thiết bị và ứng dụng, vị trí gần đúng suy ra từ thông tin mạng, phiên chơi và sự kiện mua hàng. [Thông tin dữ liệu của Firebase](https://firebase.google.com/docs/ios/app-store-data-collection).
+
+Ở phiên bản có báo cáo sự cố, Firebase Crashlytics nhận một báo cáo kỹ thuật khi game bị thoát đột ngột hoặc gặp lỗi: loại lỗi, vị trí trong mã, mẫu máy, phiên bản iOS và game, thời điểm và mã bản cài đặt. Chúng tôi chỉ dùng báo cáo này để tìm và sửa lỗi. Lỗi do mã của game ghi lại được gửi không kèm nội dung thông báo lỗi. [Dữ liệu Crashlytics](https://firebase.google.com/support/privacy).
 
 ### Quảng cáo nhận thưởng
 

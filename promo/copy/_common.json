@@ -50,7 +50,8 @@
       "zh-Hans": "同一开发者出品",
       "zh-Hant": "同開發者出品",
       "ar": "من المطوّر نفسه",
-      "pl": "Od tego samego twórcy"
+      "pl": "Od tego samego twórcy",
+      "uk": "Від того ж розробника"
     },
     "Get {app}": {
       "en": "Get {app}",
@@ -76,7 +77,8 @@
       "zh-Hans": "获取 {app}",
       "zh-Hant": "取得 {app}",
       "ar": "احصل على {app}",
-      "pl": "Pobierz {app}"
+      "pl": "Pobierz {app}",
+      "uk": "Отримати {app}"
     },
     "Open {app}": {
       "en": "Open {app}",
@@ -102,7 +104,8 @@
       "zh-Hans": "打开 {app}",
       "zh-Hant": "開啟 {app}",
       "ar": "افتح {app}",
-      "pl": "Otwórz {app}"
+      "pl": "Otwórz {app}",
+      "uk": "Відкрити {app}"
     },
     "Not now": {
       "en": "Not now",
@@ -128,7 +131,8 @@
       "zh-Hans": "以后再说",
       "zh-Hant": "暫時不要",
       "ar": "ليس الآن",
-      "pl": "Może później"
+      "pl": "Może później",
+      "uk": "Не зараз"
     },
     "Take a little break": {
       "en": "Take a little break",
