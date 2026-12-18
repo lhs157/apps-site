@@ -848,6 +848,67 @@
         "pl": "Broń bramy przed nawałą goblinów"
       },
       "icon": "promo/img/goblinrush-icon-v1.webp"
+    },
+    "otterweekend": {
+      "family": "game",
+      "name": {
+        "en": "Raccoon Fix It",
+        "da": "Raccoon Fix It",
+        "de": "Raccoon Fix It",
+        "es": "Raccoon Fix It",
+        "fi": "Raccoon Fix It",
+        "fr": "Raccoon Fix It",
+        "id": "Raccoon Fix It",
+        "it": "Raccoon Fix It",
+        "ja": "Raccoon Fix It",
+        "ko": "Raccoon Fix It",
+        "ms": "Raccoon Fix It",
+        "nb": "Raccoon Fix It",
+        "nl": "Raccoon Fix It",
+        "pt": "Raccoon Fix It",
+        "pt-PT": "Raccoon Fix It",
+        "ru": "Raccoon Fix It",
+        "sv": "Raccoon Fix It",
+        "th": "Raccoon Fix It",
+        "tr": "Raccoon Fix It",
+        "vi": "Raccoon Fix It",
+        "zh-Hans": "Raccoon Fix It",
+        "zh-Hant": "Raccoon Fix It",
+        "ar": "Raccoon Fix It",
+        "pl": "Raccoon Fix It"
+      },
+      "tagline": {
+        "en": "Cozy puzzles and home repairs",
+        "da": "Hyggelige gåder og små reparationer",
+        "de": "Gemütliche Rätsel und kleine Reparaturen",
+        "es": "Puzles relajantes y arreglos en casa",
+        "fi": "Leppoisia pulmia ja kodin korjauksia",
+        "fr": "Des puzzles et du bricolage en douceur",
+        "id": "Teka-teki santai dan perbaikan rumah",
+        "it": "Rompicapi rilassanti e lavoretti in casa",
+        "ja": "のんびりパズルとおうちの修理",
+        "ko": "편안한 퍼즐과 집수리",
+        "ms": "Teka-teki santai dan membaiki rumah",
+        "nb": "Koselige gåter og små reparasjoner",
+        "nl": "Ontspannen puzzelen en klussen in huis",
+        "pt": "Quebra-cabeças e consertos em casa",
+        "pt-PT": "Puzzles tranquilos e reparações em casa",
+        "ru": "Уютные головоломки и ремонт дома",
+        "sv": "Mysiga pussel och små reparationer",
+        "th": "ไขปริศนาสบาย ๆ และซ่อมแซมบ้าน",
+        "tr": "Keyifli bulmacalar ve ev tamiratı",
+        "vi": "Giải đố thư giãn và sửa nhà",
+        "zh-Hans": "轻松解谜，修缮小屋",
+        "zh-Hant": "輕鬆解謎，修繕小屋",
+        "ar": "ألغاز مريحة وإصلاحات منزلية",
+        "pl": "Relaksujące łamigłówki i domowe naprawy"
+      },
+      "icon": "promo/img/otterweekend-icon-v1.webp",
+      "ios": {
+        "appStoreId": "6848571939",
+        "scheme": "lhs157otterweekend",
+        "listed": false
+      }
     }
   }
 }
