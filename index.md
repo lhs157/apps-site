@@ -4,6 +4,14 @@ Apps built with care for Vietnamese users.
 
 ---
 
+## Raccoon Fix It — Cùng gấu mèo sửa nhà
+
+Solve puzzles to earn stars and help a raccoon repair and decorate a house.
+
+- [Support & Contact](raccoon-fix-it/support.md)
+
+---
+
 ## Warren Peace — Bảo vệ vườn cà rốt
 
 Help a rabbit defend the garden by merging cards, improving gear and growing the garden between battles.
