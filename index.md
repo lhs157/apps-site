@@ -8,6 +8,7 @@ Apps built with care for Vietnamese users.
 
 Solve puzzles to earn stars and help a raccoon repair and decorate a house.
 
+- [Privacy Policy](raccoon-fix-it/privacy-policy.md)
 - [Support & Contact](raccoon-fix-it/support.md)
 
 ---

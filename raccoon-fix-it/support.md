@@ -2,6 +2,8 @@
 
 [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com)
 
+[Privacy Policy / Chính sách quyền riêng tư](privacy-policy)
+
 ## English
 
 **How do I start?** Choose a puzzle. For Marble Tray, swipe to tilt the tray to guide the marbles into the brass cups and avoid the holes. For Paint the Wall, choose a paint can and tap a patch of wall. Make the whole wall one color before the paint runs out.
