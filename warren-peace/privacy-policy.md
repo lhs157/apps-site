@@ -1,10 +1,10 @@
-# Privacy Policy — Warren Peace
+# Privacy Policy — Grumpy Bunny (formerly Warren Peace)
 
 **Last updated 2026-12-17 · Contact [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com)**
 
 ## English
 
-Luu Hong Son develops Warren Peace for iOS. You can play without creating a game account. This policy explains what the game and its service providers process.
+Luu Hong Son develops Grumpy Bunny (formerly Warren Peace) for iOS. You can play without creating a game account. This policy explains what the game and its service providers process.
 
 ### Your saved game
 
@@ -54,7 +54,7 @@ Email [luuhongson157@gmail.com](mailto:luuhongson157@gmail.com) to ask about dat
 
 ## Tiếng Việt
 
-Warren Peace là trò chơi trên iOS do Luu Hong Son phát triển. Bạn có thể chơi mà không cần tạo tài khoản game. Chính sách này giải thích cách trò chơi và các nhà cung cấp dịch vụ xử lý dữ liệu.
+Grumpy Bunny (trước đây là Warren Peace) là trò chơi trên iOS do Luu Hong Son phát triển. Bạn có thể chơi mà không cần tạo tài khoản game. Chính sách này giải thích cách trò chơi và các nhà cung cấp dịch vụ xử lý dữ liệu.
 
 ### Tiến độ chơi
 
