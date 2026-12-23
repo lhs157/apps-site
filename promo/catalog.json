@@ -909,6 +909,69 @@
         "scheme": "lhs157otterweekend",
         "listed": false
       }
+    },
+    "grumpybunny": {
+      "family": "game",
+      "name": {
+        "en": "Grumpy Bunny",
+        "ar": "Grumpy Bunny",
+        "de": "Grumpy Bunny",
+        "es": "Grumpy Bunny",
+        "fr": "Grumpy Bunny",
+        "id": "Grumpy Bunny",
+        "it": "Grumpy Bunny",
+        "ja": "Grumpy Bunny",
+        "ko": "Grumpy Bunny",
+        "nl": "Grumpy Bunny",
+        "pl": "Grumpy Bunny",
+        "pt": "Grumpy Bunny",
+        "ru": "Grumpy Bunny",
+        "sv": "Grumpy Bunny",
+        "th": "Grumpy Bunny",
+        "tr": "Grumpy Bunny",
+        "uk": "Grumpy Bunny",
+        "vi": "Grumpy Bunny",
+        "zh-Hans": "Grumpy Bunny",
+        "zh-Hant": "Grumpy Bunny",
+        "da": "Grumpy Bunny",
+        "fi": "Grumpy Bunny",
+        "ms": "Grumpy Bunny",
+        "nb": "Grumpy Bunny",
+        "pt-PT": "Grumpy Bunny"
+      },
+      "tagline": {
+        "en": "Merge cards, hit harder",
+        "ar": "ادمج البطاقات، اضرب أقوى",
+        "de": "Karten verbinden, härter zuschlagen",
+        "es": "Fusiona cartas, pega más duro",
+        "fr": "Fusionne les cartes, frappe plus fort",
+        "id": "Gabung kartu, pukul lebih keras",
+        "it": "Fondi le carte, colpisci più forte",
+        "ja": "カードを合成、威力アップ",
+        "ko": "카드 합쳐서 더 세게!",
+        "nl": "Voeg kaarten samen, sla harder",
+        "pl": "Łącz karty, bij mocniej",
+        "pt": "Funda cartas, bata mais forte",
+        "ru": "Объединяй карты — бей сильнее",
+        "sv": "Slå ihop kort, slå hårdare",
+        "th": "ผสานการ์ด ตีแรงขึ้น",
+        "tr": "Kartları birleştir, daha sert vur",
+        "uk": "Об'єднуй картки — бий сильніше",
+        "vi": "Ghép thẻ, đánh mạnh hơn",
+        "zh-Hans": "合成卡牌，出手更狠",
+        "zh-Hant": "合成卡牌，出手更狠",
+        "da": "Flet kort, og slå hårdere",
+        "fi": "Yhdistä kortteja, iske kovempaa",
+        "ms": "Gabung kad, pukul lebih kuat",
+        "nb": "Slå sammen kort, slå hardere",
+        "pt-PT": "Junta cartas e bate com mais força"
+      },
+      "icon": "promo/img/grumpybunny-icon-v1.webp",
+      "ios": {
+        "appStoreId": "6846072535",
+        "scheme": "lhs157warrenpeace",
+        "listed": true
+      }
     }
   }
 }
